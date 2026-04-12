@@ -1,0 +1,73 @@
+# Career-Ops Profile Configuration
+# Halil Ibrahim Demirel — Senior AI Engineer
+
+candidate:
+  full_name: "Halil Ibrahim Demirel"
+  email: "halil.i.demirel@gmail.com"
+  phone: "+44 7840 948 398"
+  location: "Newbury, UK"
+  linkedin: "linkedin.com/in/halil-ibrahim-demirel-6b393759"
+  portfolio_url: "https://www.hidstech.co.uk"
+  github: "github.com/hidemirel"
+
+target_roles:
+  primary:
+    - "Senior AI Engineer"
+    - "Staff AI/ML Engineer"
+    - "AI Architect"
+  archetypes:
+    - name: "Senior AI/ML Engineer"
+      level: "Senior/Staff"
+      fit: "primary"
+    - name: "Agentic AI / LLM Engineer"
+      level: "Senior"
+      fit: "primary"
+    - name: "AI Solutions Architect"
+      level: "Senior"
+      fit: "secondary"
+    - name: "Forward Deployed AI Engineer"
+      level: "Senior"
+      fit: "secondary"
+    - name: "AI Technical Consultant"
+      level: "Senior"
+      fit: "adjacent"
+
+narrative:
+  headline: "Senior AI Engineer | LLM systems, agentic AI, production RAG — 15 years in tech, 6+ years in AI/ML"
+  exit_story: >
+    Started as a network engineer at Turkcell, transitioned into AI/ML, led enterprise AI transformation at Vodafone UK,
+    consulted at Cisco, and now building ProWry — a production multi-agent SaaS for grant writing — as a solo founder.
+    Deep end-to-end ownership: from infrastructure to LLM orchestration to client-facing product. Looking for Senior/Staff AI
+    engineering roles where I can bring production AI systems to life at scale.
+  superpowers:
+    - "Production LLM systems — not just prototypes, but shipped, scalable, monitored"
+    - "Multi-agent orchestration with LangGraph/LangChain in real production environments"
+    - "RAG architecture — from chunking strategy to vector search to latency optimization"
+    - "Claude Code power user — AI-accelerated development cycles, features in 2–3 week sprints"
+    - "Client-facing credibility — C-suite presentations, securing executive buy-in for AI initiatives"
+    - "Full-stack AI ownership — FastAPI, GCP, Docker, CI/CD, Stripe, Auth — no handoffs needed"
+  proof_points:
+    - name: "ProWry — Multi-agent grant writing SaaS"
+      url: "https://www.prowry.com"
+      hero_metric: "Production multi-agent system with sub-2s RAG responses, built solo with Claude Code"
+    - name: "Vodafone UK AI Transformation"
+      hero_metric: "20% operational efficiency improvement; GenAI chatbot deployed to full enterprise sales team"
+    - name: "Cisco SLA Automation"
+      hero_metric: "~40% reduction in manual SLA configuration effort via FastAPI + Pydantic automation"
+
+compensation:
+  target_range: "£90K–£130K (perm) or £600–£800/day (contract)"
+  currency: "GBP"
+  minimum: "£80K (perm) / £550/day (contract)"
+  location_flexibility: "Fully remote; open to occasional on-site in London (1–2 days/month max)"
+
+location:
+  country: "United Kingdom"
+  city: "Newbury"
+  timezone: "GMT/BST"
+  visa_status: "UK resident — no sponsorship needed"
+  ir35_status: "Outside IR35 — B2B via Hidstech Ltd"
+  remote_preference: "Remote-first; will not consider 3+ days/week on-site"
+
+language:
+  modes_dir: "modes"   # change to "modes/de" for German, "modes/fr" for French, "modes/ja" for Japanese

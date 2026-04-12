@@ -1,5 +1,4 @@
-# Personal data (user fills these)
-data/applications.md
+# Personal data (frequently changing — keep local only)
 data/pipeline.md
 data/scan-history.tsv
 reports/*.md
@@ -15,10 +14,7 @@ batch/tracker-additions/**/*.tsv
 jds/*
 !jds/.gitkeep
 
-# User config and customization (never auto-updated)
-config/profile.yml
-portals.yml
-modes/_profile.md
+# System state (auto-generated, not needed in repo)
 .update-dismissed
 .update-lock
 
@@ -31,6 +27,7 @@ bun.lock
 .DS_Store
 *.mov
 *.mp4
+*.pdf
 
 # Claude Code local
 .claude/settings.local.json
